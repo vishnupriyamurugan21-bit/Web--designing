@@ -1,0 +1,30 @@
+<html>
+<head>
+<title> day 1 of task </title>
+</head>
+<body>
+<h1 style="color:brown"> HTML language </h1>
+<p> HTML languvage is a basic knowledge you need to know to create websites. it is quite  
+simple and all the websites are using it. Advanced websites are using a few more languvages
+together with HTML.</p>
+<h2 style="color:brown">Editor </h2>
+<p> To write a HTML code its not a good idea to use a simple Notepad 
+because it miss a lot of features like code highlighting or UTF 
+encoding support.</p>
+<h3 style="color:brown"> PSpad </h3>
+<p> At the beginning webdesigners may use Notepad++ which is a really good editor.
+</p>
+<h2 style="color:brown"> HTMLpage </h2>
+<p> HTML page can be created easily, basically it's just a text document.
+</p> 
+<h3 style="color:brown"> Tags </h3>
+<p> HTML consists from marks (so-called tags). By itself it allows to give the elements on the page
+some meaning and this is its main task. Firstly HTML was used for graphic styling of pages but
+the resulting websites were confusing so it has been limited just to web content.
+</p>
+<h3 style="color:brown">Doctype </h3>
+<p> The very first tag in HTML document is doctype. It defines that the text file is a HTML document.
+</p>
+<h3 style="color:brown"> HTML </h3>
+<p> whole document is placed inside the HTML tag. this tag is divided into 2 tags. </p>
+</body>
