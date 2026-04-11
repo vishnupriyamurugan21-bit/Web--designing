@@ -1,0 +1,32 @@
+<html>
+
+<head>
+<title> day 1 of html class </title> 
+</head>
+
+<body>
+
+<p>vishnu</P>
+<h1 style="color:brown;font-size:px;border:1px dashed brown">introduction to html</h1>
+<h2> priya </h2>
+<h3> vishnu priya </h3>
+<h4> full stack </h4>
+<h5> python </h5>
+<h6> web desining </h6>
+<pre>python full stack
+         student.</pre>
+<p>python full stack
+         student.</p>
+<tt>python full stack
+           student.</tt>
+<p>python full<br>stack student.</p>
+<br>
+<hr1>
+<p>python full stack student.</p>
+<a href ="https://www.bing.com/search?q=hackerrank">
+click hear
+<img src="‪C:\Users\vishn\OneDrive\Pictures\FZ-FI.jpg‪">
+
+</body>
+</html></body>
+</html>
