@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Feedback Form</title>
+</head>
+<body>
+
+<h1>My feedback form</h1>
+
+<form>
+
+    
+    <label>Name:</label>
+    <input type="text" name="name"><br><br>
+
+    
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+
+    <label>Password:</label>
+    <input type="password" name="password"><br><br>
+
+
+    <p>Please check all the emotions that apply to you:</p>
+    <input type="checkbox" name="emotion" value="angry"> Angry<br>
+    <input type="checkbox" name="emotion" value="sad"> Sad<br>
+    <input type="checkbox" name="emotion" value="happy"> Happy<br>
+    <input type="checkbox" name="emotion" value="ambivalent"> Ambivalent<br><br>
+
+    
+    <p>How satisfied were you with our service?</p>
+    <input type="radio" name="satisfaction" value="very satisfied"> Very satisfied<br>
+    <input type="radio" name="satisfaction" value="satisfied"> Satisfied<br>
+    <input type="radio" name="satisfaction" value="neutral"> Didn't care<br>
+    <input type="radio" name="satisfaction" value="dissatisfied"> Dissatisfied<br>
+    <input type="radio" name="satisfaction" value="very dissatisfied"> Very dissatisfied<br><br>
+
+    
+    <label>Further comments:</label><br>
+    <textarea rows="4" cols="40"></textarea><br><br>
+
+    
+    <label>Bio photo:</label>
+    <input type="file"><br><br>
+
+    <label>Location visited:</label>
+    <select>
+        <option>Select location</option>
+        <option>Chennai</option>
+        <option>Madurai</option>
+        <option>Coimbatore</option>
+    </select><br><br>
+
+    
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
